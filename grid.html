@@ -1,0 +1,99 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Grid
+        </title>
+        <style>
+            .parent 
+            {
+                height:300px;
+                width: 400px;
+                border: 1px solid black;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                justify-content: center;
+                place-items: center;
+            }
+            .child1 
+            {
+                height: 80px;
+                width: 100px;
+                border:1px dashed green;
+                background-color: aqua;
+            }
+
+            .child2
+            {
+                height: 80px;
+                width: 100px;
+                border:1px dashed green;
+                background-color: aqua;
+            }
+
+            .child3
+            {
+                height: 80px;
+                width: 100px;
+                border:1px dashed green;
+                background-color: aqua;
+            }
+
+            @media(max-width:768px)
+            {
+                
+
+                .parent
+            {
+                height:300px;
+                width: 400px;
+                border: 1px solid black;
+                display: grid;
+                grid-template-columns: auto;
+                
+            }
+                
+                .child1
+                {
+                height: 80px;
+                width: 100px;
+                border:1px dashed green;
+                background-color: aqua;
+                
+                }
+
+                .child2
+                {
+                height: 80px;
+                width: 100px;
+                border:1px dashed green;
+                background-color: aqua;
+                display: flex;
+                justify-content: center;
+                
+
+                }
+
+                .child3
+            {
+                height: 80px;
+                width: 100px;
+                border:1px dashed green;
+                background-color: aqua;
+                justify-content: right;
+            }
+        }
+        
+            
+            </style>
+    </head>
+            <body>
+                <div class="parent">
+                    <div class="child1"> child1 </div>
+                    <div class="child2"> child2 </div>
+                    <div class="child3"> child3 </div>
+                </div>
+            </body>
+</html>
+
